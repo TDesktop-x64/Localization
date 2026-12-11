@@ -132,8 +132,8 @@
     "lng_pinned_message_view": "Просмотреть закрепленные сообщения",
     "lng_go_to_first_message": "Перейти к первому сообщению",
 
-    "lng_send_unformatted": "Send unformatted",
-    "lng_settings_send_unformatted": "Show Send unformatted option",
+    "lng_send_unformatted": "Отправить без форматирования",
+    "lng_settings_send_unformatted": "Показывать опцию отправки без форматирования",
 
     "lng_proxy_remove_all": "Удалить все прокси",
 
