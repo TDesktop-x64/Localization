@@ -141,5 +141,16 @@
 
     "lng_group_requests_ban": "Ban",
 
-    "lng_blocked_user_hint": "[Blocked User Message]\n"
+    "lng_blocked_user_hint": "[Blocked User Message]\n",
+
+    "lng_clear_recent_stickers_title": "Zuletzt verwendete Sticker löschen",
+    "lng_clear_recent_stickers_text": "Möchtest du alle zuletzt verwendeten Sticker löschen?",
+    "lng_clear_recent_stickers_confirm": "Alle löschen",
+    "lng_edit_save_unformatted": "Unformatiert speichern",
+    "lng_shortcuts_send_unformatted": "Unformatiert senden",
+    "lng_settings_who_reacted_top": "Reagierende oben anzeigen",
+    "lng_net_download_speed_boost_default": "Deaktiviert (128 KB × 8)",
+    "lng_net_download_speed_boost_medium": "Mittel (1 MB × 8)",
+    "lng_net_download_speed_boost_high": "Hoch (1 MB × 16)",
+    "lng_net_download_speed_boost_desc": "Warnung: Vergrößert Download-Blöcke und Streaming-Parallelität bei Verbindungen mit hoher Latenz. Hohe Werte brauchen mehr Speicher oder laufen in langsamen Netzen schlechter. Nutzung auf eigene Gefahr."
 }

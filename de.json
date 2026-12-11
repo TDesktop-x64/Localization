@@ -19,7 +19,7 @@
     "lng_settings_pin_voice_chat": "Sprachchat oben fixieren",
     "lng_settings_unpin_voice_chat": "Loslösen",
     "lng_settings_radio_controller": "Radio-Controller",
-    "lng_settings_auto_unmute": "Automatisch stummschalten",
+    "lng_settings_auto_unmute": "Stummschaltung automatisch aufheben",
     "lng_settings_other": "Anderes",
     "lng_settings_hide_all_chats": "Verstecke \"Alle Chats\" Ordner",
     "lng_settings_replace_edit_button": "Ersetze \"Bearbeite\" Taste durch Gespeicherte Nachrichten",
@@ -27,7 +27,7 @@
     "lng_settings_hide_messages": "Verstecke Nachrichten von blockierten Benutzern",
     "lng_settings_disable_premium_animation": "Premium Animation deaktivieren",
     "lng_settings_disable_global_search": "Globale Suche deaktivieren",
-    "lng_settings_show_group_sender_avatar": "Show sender's avatar in groups",
+    "lng_settings_show_group_sender_avatar": "Absender-Avatar in Gruppen anzeigen",
     "lng_settings_show_seconds": "Zeit mit Sekunden",
     "lng_settings_show_view_as_json": "Zeige ansicht als JSON",
     "lng_settings_hide_counter": "Verstecke Online-Benutzer-Zahl",
@@ -133,7 +133,7 @@
     "lng_go_to_first_message": "Zur ersten Nachricht springen",
 
     "lng_send_unformatted": "Send unformatted",
-    "lng_settings_send_unformatted": "Show Send unformatted option",
+    "lng_settings_send_unformatted": "Option „Unformatiert senden“ anzeigen",
 
     "lng_proxy_remove_all": "Alle Proxies entfernen",
 
@@ -141,5 +141,16 @@
 
     "lng_group_requests_ban": "Ban",
 
-    "lng_blocked_user_hint": "[Blockierte Nachricht]\n"
+    "lng_blocked_user_hint": "[Blockierte Nachricht]\n",
+
+    "lng_clear_recent_stickers_title": "Zuletzt verwendete Sticker löschen",
+    "lng_clear_recent_stickers_text": "Möchtest du alle zuletzt verwendeten Sticker löschen?",
+    "lng_clear_recent_stickers_confirm": "Alle löschen",
+    "lng_edit_save_unformatted": "Unformatiert speichern",
+    "lng_shortcuts_send_unformatted": "Unformatiert senden",
+    "lng_settings_who_reacted_top": "Reagierende oben anzeigen",
+    "lng_net_download_speed_boost_default": "Deaktiviert (128 KB × 8)",
+    "lng_net_download_speed_boost_medium": "Mittel (1 MB × 8)",
+    "lng_net_download_speed_boost_high": "Hoch (1 MB × 16)",
+    "lng_net_download_speed_boost_desc": "Warnung: Vergrößert Download-Blöcke und Streaming-Parallelität bei Verbindungen mit hoher Latenz. Hohe Werte brauchen mehr Speicher oder laufen in langsamen Netzen schlechter. Nutzung auf eigene Gefahr."
 }
